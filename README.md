@@ -34,28 +34,3 @@ entre-paginas/
 - **Modern Normalize:** normalización de estilos entre navegadores.
 
 No se necesita JavaScript. El menú móvil se abre y se cierra con un checkbox y CSS.
-
-## Cómo abrir la página en local
-
-1. Descarga o clona este repositorio.
-2. Abre la carpeta del proyecto.
-3. Haz doble clic en `index.html` o ábrelo desde tu navegador.
-
-Para ver las imágenes, fuentes e iconos externos es necesaria una conexión a Internet.
-
-## Publicar en GitHub Pages
-
-1. Entra en GitHub e inicia sesión.
-2. Crea un repositorio nuevo, por ejemplo `entre-paginas`.
-3. Sube `index.html`, la carpeta `css` y los archivos Markdown.
-4. En el repositorio, entra en **Settings**.
-5. Abre **Pages** en el menú lateral.
-6. En **Build and deployment**, selecciona **Deploy from a branch**.
-7. Elige la rama `main` y la carpeta `/ (root)`. Pulsa **Save**.
-8. Espera a que GitHub Pages publique la web. La dirección aparecerá en el apartado **Pages**.
-
-La página principal debe llamarse `index.html` y estar en la raíz del repositorio para que GitHub Pages la encuentre directamente.
-
-## Personalización
-
-Puedes cambiar el texto, los títulos de ejemplo y los enlaces sociales desde `index.html`. Los colores principales y las tipografías están definidos al principio de `css/estilos.css`, dentro de `:root`.
