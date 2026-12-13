@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre Páginas: recomendaciones, géneros y pequeños rincones para disfrutar de la lectura.">
+  <meta name="keywords" content="libros, lectura, recomendaciones, literatura, novelas">
+  <meta name="author" content="Tu nombre">
+  <meta name="theme-color" content="#f5efe5">
+  <title>Entre Páginas | Un rincón para leer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <header class="cabecera" id="inicio">
+    <div class="contenedor barra">
+      <a class="marca" href="#inicio" aria-label="Entre Páginas, inicio">
+        <span class="marca-icono material-symbols-outlined">auto_stories</span>
+        <span>entre <strong>páginas</strong></span>
+      </a>
+
+      <input class="menu-check" type="checkbox" id="menu-check">
+      <label class="menu-boton" for="menu-check" aria-label="Abrir o cerrar el menú">
+        <span class="material-symbols-outlined">menu</span>
+      </label>
+
+      <nav class="navegacion" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#recomendados">Recomendados</a>
+        <a href="#generos">Géneros</a>
+        <a href="#rincon">Nuestro rincón</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <div class="hero-texto">
+          <span class="etiqueta"><span class="punto"></span> TU PRÓXIMA HISTORIA TE ESPERA</span>
+          <h1>Hay mundos<br>entre <em>páginas.</em></h1>
+          <p>Un lugar para descubrir historias, encontrar tu próxima lectura y disfrutar de esos pequeños momentos que solo un libro puede regalar.</p>
+          <a class="boton" href="#recomendados">Descubrir libros <span class="material-symbols-outlined">arrow_forward</span></a>
+        </div>
+        <div class="hero-imagen">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1000&q=85" alt="Libros abiertos y apilados en una mesa de lectura">
+          <div class="nota-imagen">
+            <span class="material-symbols-outlined">local_florist</span>
+            <span>Un café, una manta<br>y un buen libro.</span>
+          </div>
+        </div>
+      </div>
+      <div class="hoja-decorativa">✳</div>
+    </section>
+
+    <section class="seccion recomendados" id="recomendados">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <div>
+            <span class="sobre-titulo">UNA BUENA ELECCIÓN</span>
+            <h2>Lecturas para <em>quedarse.</em></h2>
+          </div>
+          <p>Historias que acompañan, emocionan y dejan huella mucho después de cerrar el libro.</p>
+        </div>
+
+        <div class="rejilla-libros">
+          <article class="tarjeta-libro">
+            <div class="portada portada-uno">
+              <span class="portada-pequeno">UNA HISTORIA PARA SENTIR</span>
+              <span class="portada-titulo">La vida<br>en pausa</span>
+              <span class="portada-autor">LECTURA RECOMENDADA</span>
+            </div>
+            <div class="datos-libro">
+              <span class="categoria">NOVELA CONTEMPORÁNEA</span>
+              <h3>La vida en pausa</h3>
+              <p>Para recordar que a veces parar también es avanzar.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-libro">
+            <div class="portada portada-dos">
+              <span class="portada-pequeno">MISTERIO ENTRE SOMBRAS</span>
+              <span class="portada-titulo">El último<br>otoño</span>
+              <span class="portada-autor">LECTURA RECOMENDADA</span>
+            </div>
+            <div class="datos-libro">
+              <span class="categoria">MISTERIO</span>
+              <h3>El último otoño</h3>
+              <p>Un secreto, una casa antigua y demasiadas preguntas.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-libro">
+            <div class="portada portada-tres">
+              <span class="portada-pequeno">PALABRAS QUE ABRAZAN</span>
+              <span class="portada-titulo">Pequeñas<br>cosas</span>
+              <span class="portada-autor">LECTURA RECOMENDADA</span>
+            </div>
+            <div class="datos-libro">
+              <span class="categoria">POESÍA</span>
+              <h3>Pequeñas cosas</h3>
+              <p>Textos breves para mirar lo cotidiano de otra manera.</p>
+            </div>
+          </article>
+        </div>
+        <p class="aclaracion">Los títulos de esta selección son propuestas ficticias creadas para el diseño de la página.</p>
+      </div>
+    </section>
+
+    <section class="seccion generos" id="generos">
+      <div class="contenedor">
+        <div class="encabezado-seccion centrado">
+          <span class="sobre-titulo">CADA LECTOR, UN MUNDO</span>
+          <h2>¿Qué te apetece <em>leer hoy?</em></h2>
+          <p>Hay una historia para cada momento. Encuentra el género que más va contigo.</p>
+        </div>
+        <div class="rejilla-generos">
+          <article class="genero">
+            <span class="material-symbols-outlined">favorite</span>
+            <h3>Romance</h3>
+            <p>Historias que hacen latir un poquito más rápido.</p>
+          </article>
+          <article class="genero">
+            <span class="material-symbols-outlined">manage_search</span>
+            <h3>Misterio</h3>
+            <p>Enigmas, secretos y páginas que no puedes soltar.</p>
+          </article>
+          <article class="genero">
+            <span class="material-symbols-outlined">explore</span>
+            <h3>Fantasía</h3>
+            <p>Puertas a mundos que solo existen en la imaginación.</p>
+          </article>
+          <article class="genero">
+            <span class="material-symbols-outlined">edit_note</span>
+            <h3>Poesía</h3>
+            <p>Palabras pequeñas capaces de decir muchísimo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rincon" id="rincon">
+      <div class="contenedor rincon-contenido">
+        <div class="rincon-imagen">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85" alt="Estanterías de una biblioteca llenas de libros">
+        </div>
+        <aside class="rincon-texto">
+          <span class="sobre-titulo">NUESTRO PEQUEÑO RINCÓN</span>
+          <h2>Leer también es una forma de <em>viajar.</em></h2>
+          <p>En Entre Páginas creemos que no hace falta ir muy lejos para vivir una aventura. Basta con encontrar un lugar tranquilo, abrir un libro y dejarse llevar.</p>
+          <p>Prepara tu bebida favorita, ponte cómodo y regálate un ratito para ti.</p>
+          <a class="enlace" href="#inicio">Volver al principio <span class="material-symbols-outlined">north_east</span></a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <div>
+        <a class="marca marca-pie" href="#inicio">
+          <span class="material-symbols-outlined">auto_stories</span>
+          <span>entre <strong>páginas</strong></span>
+        </a>
+        <p>Un rincón para perderse<br>y encontrarse leyendo.</p>
+      </div>
+      <div class="redes">
+        <span>SÍGUENOS EN</span>
+        <div class="iconos-redes">
+          <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="https://www.goodreads.com/" aria-label="Goodreads"><i class="fa-brands fa-goodreads-g"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="contenedor copyright">
+      <span>© 2026 Entre Páginas</span>
+      <span>Hecho con cariño y muchas ganas de leer.</span>
+    </div>
+  </footer>
+
+  <a class="volver-arriba" href="#inicio" aria-label="Volver arriba">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </a>
+</body>
+</html>

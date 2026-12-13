@@ -1,0 +1,669 @@
+/* ENTRE PÁGINAS - Hoja de estilos principal */
+
+/* 1. Variables globales */
+:root {
+  --crema: #f5efe5;
+  --papel: #fffaf2;
+  --marron: #49352b;
+  --marron-claro: #806858;
+  --terracota: #b96545;
+  --terracota-oscuro: #91472f;
+  --verde: #68745a;
+  --linea: #e6d9c9;
+  --blanco: #ffffff;
+  --fuente-titulos: "Playfair Display", Georgia, serif;
+  --fuente-texto: "DM Sans", Arial, sans-serif;
+}
+
+/* 2. Estilos generales */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--marron);
+  font-family: var(--fuente-texto);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contenedor {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* 3. Cabecera y menú */
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 250, 242, 0.96);
+  border-bottom: 1px solid var(--linea);
+}
+
+.barra {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--marron);
+  font-family: var(--fuente-titulos);
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+
+.marca strong {
+  color: var(--terracota);
+  font-weight: 700;
+}
+
+.marca-icono,
+.marca .material-symbols-outlined {
+  color: var(--terracota);
+  font-size: 29px;
+}
+
+.navegacion {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.navegacion a {
+  color: var(--marron-claro);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navegacion a:hover {
+  color: var(--terracota);
+}
+
+.menu-check,
+.menu-boton {
+  display: none;
+}
+
+/* 4. Portada */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 82px 0 94px;
+  background: var(--crema);
+}
+
+.hero-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 65px;
+}
+
+.hero-texto {
+  flex: 1;
+  max-width: 510px;
+}
+
+.etiqueta,
+.sobre-titulo,
+.categoria {
+  color: var(--terracota-oscuro);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.punto {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--verde);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+h1 {
+  margin: 22px 0;
+  font-size: clamp(48px, 6vw, 76px);
+  letter-spacing: -2px;
+}
+
+h1 em,
+h2 em {
+  color: var(--terracota);
+  font-weight: 500;
+}
+
+.hero-texto > p {
+  max-width: 440px;
+  margin-bottom: 30px;
+  color: var(--marron-claro);
+  font-size: 15px;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 20px;
+  border-radius: 4px;
+  background: var(--terracota);
+  color: var(--blanco);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.boton:hover {
+  transform: translateY(-2px);
+  background: var(--terracota-oscuro);
+}
+
+.boton .material-symbols-outlined {
+  font-size: 18px;
+}
+
+.hero-imagen {
+  position: relative;
+  flex: 0 1 490px;
+}
+
+.hero-imagen img {
+  width: 100%;
+  height: 390px;
+  border-radius: 48% 48% 5px 5px;
+  object-fit: cover;
+}
+
+.nota-imagen {
+  position: absolute;
+  right: -22px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 19px;
+  border: 1px solid var(--linea);
+  border-radius: 4px;
+  background: var(--papel);
+  color: var(--marron-claro);
+  font-family: var(--fuente-titulos);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.nota-imagen .material-symbols-outlined {
+  color: var(--terracota);
+  font-size: 27px;
+}
+
+.hoja-decorativa {
+  position: absolute;
+  bottom: 15px;
+  left: 5%;
+  color: #d7b99b;
+  font-size: 35px;
+}
+
+/* 5. Secciones y libros */
+.seccion {
+  padding: 88px 0;
+}
+
+.encabezado-seccion {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 35px;
+  margin-bottom: 38px;
+}
+
+.encabezado-seccion h2,
+.rincon-texto h2 {
+  margin: 10px 0 0;
+  font-size: 43px;
+  letter-spacing: -1px;
+}
+
+.encabezado-seccion > p {
+  max-width: 370px;
+  margin-bottom: 4px;
+  color: var(--marron-claro);
+  font-size: 14px;
+}
+
+.rejilla-libros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.tarjeta-libro {
+  overflow: hidden;
+  border: 1px solid var(--linea);
+  border-radius: 5px;
+  background: var(--blanco);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-libro:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(73, 53, 43, 0.09);
+}
+
+.portada {
+  min-height: 270px;
+  margin: 15px;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff8eb;
+}
+
+.portada-uno {
+  background: linear-gradient(145deg, #a65c43, #693e35);
+}
+
+.portada-dos {
+  background: linear-gradient(145deg, #59634e, #293a34);
+}
+
+.portada-tres {
+  background: linear-gradient(145deg, #c18b60, #87583f);
+}
+
+.portada-pequeno,
+.portada-autor {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.portada-titulo {
+  margin: 25px 0;
+  font-family: var(--fuente-titulos);
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+.datos-libro {
+  padding: 7px 21px 22px;
+}
+
+.categoria {
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+.datos-libro h3,
+.genero h3 {
+  margin: 7px 0;
+  font-family: var(--fuente-titulos);
+  font-size: 22px;
+}
+
+.datos-libro p,
+.genero p {
+  margin-bottom: 0;
+  color: var(--marron-claro);
+  font-size: 13px;
+}
+
+.aclaracion {
+  margin: 18px 0 0;
+  color: var(--marron-claro);
+  font-size: 11px;
+}
+
+/* 6. Géneros */
+.generos {
+  background: var(--crema);
+}
+
+.centrado {
+  display: block;
+  text-align: center;
+}
+
+.centrado h2 {
+  margin-bottom: 12px;
+}
+
+.centrado > p {
+  color: var(--marron-claro);
+  font-size: 14px;
+}
+
+.rejilla-generos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+  margin-top: 38px;
+}
+
+.genero {
+  padding: 27px 20px;
+  border: 1px solid var(--linea);
+  border-radius: 4px;
+  background: var(--papel);
+  text-align: center;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.genero:hover {
+  transform: translateY(-4px);
+  border-color: var(--terracota);
+}
+
+.genero > .material-symbols-outlined {
+  color: var(--terracota);
+  font-size: 31px;
+}
+
+/* 7. Nuestro rincón */
+.rincon {
+  padding: 90px 0;
+}
+
+.rincon-contenido {
+  display: flex;
+  align-items: center;
+  gap: 75px;
+}
+
+.rincon-imagen {
+  flex: 1;
+}
+
+.rincon-imagen img {
+  width: 100%;
+  height: 390px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.rincon-texto {
+  flex: 1;
+  max-width: 470px;
+}
+
+.rincon-texto h2 {
+  margin: 13px 0 22px;
+}
+
+.rincon-texto p {
+  color: var(--marron-claro);
+  font-size: 14px;
+}
+
+.enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  color: var(--terracota-oscuro);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.enlace .material-symbols-outlined {
+  font-size: 17px;
+}
+
+/* 8. Pie de página */
+.pie {
+  padding: 45px 0 18px;
+  background: #49352b;
+  color: #f5efe5;
+}
+
+.pie-contenido {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  padding-bottom: 35px;
+}
+
+.marca-pie {
+  color: var(--papel);
+}
+
+.pie-contenido p {
+  margin: 12px 0 0;
+  color: #d0bfb0;
+  font-size: 12px;
+}
+
+.redes > span {
+  color: #d0bfb0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.iconos-redes {
+  display: flex;
+  gap: 11px;
+  margin-top: 13px;
+}
+
+.iconos-redes a {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #806858;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.iconos-redes a:hover {
+  background: var(--terracota);
+}
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid #6b5548;
+  color: #c7b5a6;
+  font-size: 10px;
+}
+
+/* 9. Botón fijo */
+.volver-arriba {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 5;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--linea);
+  border-radius: 50%;
+  background: var(--papel);
+  color: var(--terracota-oscuro);
+  box-shadow: 0 4px 14px rgba(73, 53, 43, 0.12);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.volver-arriba:hover {
+  background: var(--terracota);
+  color: var(--blanco);
+}
+
+/* 10. Adaptación a tablets y móviles */
+@media (max-width: 800px) {
+  .hero-contenido,
+  .rincon-contenido {
+    gap: 35px;
+  }
+
+  .hero-imagen img {
+    height: 320px;
+  }
+
+  .rejilla-generos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .encabezado-seccion h2,
+  .rincon-texto h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 650px) {
+  .contenedor {
+    width: min(100% - 36px, 520px);
+  }
+
+  .barra {
+    min-height: 68px;
+  }
+
+  .menu-boton {
+    display: block;
+    cursor: pointer;
+    color: var(--marron);
+  }
+
+  .menu-boton .material-symbols-outlined {
+    font-size: 29px;
+  }
+
+  .navegacion {
+    position: absolute;
+    top: 68px;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 18px 15px;
+    border-bottom: 1px solid var(--linea);
+    background: var(--papel);
+  }
+
+  .navegacion a {
+    padding: 11px 5px;
+  }
+
+  .menu-check:checked ~ .navegacion {
+    display: flex;
+  }
+
+  .hero {
+    padding: 58px 0 65px;
+  }
+
+  .hero-contenido,
+  .rincon-contenido {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-imagen {
+    flex-basis: auto;
+    margin: 8px 10px 0 0;
+  }
+
+  .hero-imagen img {
+    height: 300px;
+  }
+
+  .nota-imagen {
+    right: -10px;
+  }
+
+  .seccion,
+  .rincon {
+    padding: 65px 0;
+  }
+
+  .encabezado-seccion {
+    display: block;
+  }
+
+  .encabezado-seccion > p {
+    margin-top: 15px;
+  }
+
+  .rejilla-libros {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .portada {
+    min-height: 230px;
+  }
+
+  .rincon-imagen img {
+    height: 290px;
+  }
+
+  .pie-contenido {
+    gap: 25px;
+  }
+
+  .copyright {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 390px) {
+  .rejilla-generos {
+    grid-template-columns: 1fr;
+  }
+
+  .pie-contenido {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 46px;
+  }
+}
