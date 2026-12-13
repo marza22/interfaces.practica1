@@ -370,8 +370,11 @@ h2 em {
 }
 
 .centrado > p {
+  max-width: 600px;
+  margin: 12px auto 0;
   color: var(--marron-claro);
   font-size: 14px;
+  text-align: center;
 }
 
 .rejilla-generos {
