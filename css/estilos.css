@@ -1,6 +1,8 @@
+
 /* ENTRE PÁGINAS - Hoja de estilos principal */
 
 /* 1. Variables globales */
+
 :root {
   --crema: #f5efe5;
   --papel: #fffaf2;
@@ -16,6 +18,7 @@
 }
 
 /* 2. Estilos generales */
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
@@ -26,7 +29,7 @@ body {
   background: var(--papel);
   color: var(--marron);
   font-family: var(--fuente-texto);
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.7;
 }
 
@@ -46,6 +49,7 @@ a {
 }
 
 /* 3. Cabecera y menú */
+
 .cabecera {
   position: sticky;
   top: 0;
@@ -67,7 +71,7 @@ a {
   gap: 9px;
   color: var(--marron);
   font-family: var(--fuente-titulos);
-  font-size: 23px;
+  font-size: 1.4375rem;
   letter-spacing: -1px;
 }
 
@@ -79,7 +83,7 @@ a {
 .marca-icono,
 .marca .material-symbols-outlined {
   color: var(--terracota);
-  font-size: 29px;
+  font-size: 1.8125rem;
 }
 
 .navegacion {
@@ -90,7 +94,7 @@ a {
 
 .navegacion a {
   color: var(--marron-claro);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   transition: color 0.2s ease;
 }
@@ -105,6 +109,7 @@ a {
 }
 
 /* 4. Portada */
+
 .hero {
   position: relative;
   overflow: hidden;
@@ -128,7 +133,7 @@ a {
 .sobre-titulo,
 .categoria {
   color: var(--terracota-oscuro);
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 1.8px;
 }
@@ -162,7 +167,7 @@ h2 {
 
 h1 {
   margin: 22px 0;
-  font-size: clamp(48px, 6vw, 76px);
+  font-size: clamp(3rem, 6vw, 4.75rem);
   letter-spacing: -2px;
 }
 
@@ -176,7 +181,7 @@ h2 em {
   max-width: 440px;
   margin-bottom: 30px;
   color: var(--marron-claro);
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 
 .boton {
@@ -187,7 +192,7 @@ h2 em {
   border-radius: 4px;
   background: var(--terracota);
   color: var(--blanco);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   transition: background 0.2s ease, transform 0.2s ease;
 }
@@ -198,7 +203,7 @@ h2 em {
 }
 
 .boton .material-symbols-outlined {
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .hero-imagen {
@@ -226,13 +231,13 @@ h2 em {
   background: var(--papel);
   color: var(--marron-claro);
   font-family: var(--fuente-titulos);
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.4;
 }
 
 .nota-imagen .material-symbols-outlined {
   color: var(--terracota);
-  font-size: 27px;
+  font-size: 1.6875rem;
 }
 
 .hoja-decorativa {
@@ -240,17 +245,18 @@ h2 em {
   bottom: 15px;
   left: 5%;
   color: #d7b99b;
-  font-size: 35px;
+  font-size: 2.1875rem;
 }
 
 /* 5. Secciones y libros */
+
 .seccion {
   padding: 88px 0;
 }
 
 .encabezado-seccion {
   display: flex;
-  align-items: end;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 35px;
   margin-bottom: 38px;
@@ -259,7 +265,7 @@ h2 em {
 .encabezado-seccion h2,
 .rincon-texto h2 {
   margin: 10px 0 0;
-  font-size: 43px;
+  font-size: 2.6875rem;
   letter-spacing: -1px;
 }
 
@@ -267,16 +273,19 @@ h2 em {
   max-width: 370px;
   margin-bottom: 4px;
   color: var(--marron-claro);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
+/* Distribución de las tarjetas mediante Flexbox */
+
 .rejilla-libros {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
   gap: 26px;
 }
 
 .tarjeta-libro {
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
   border: 1px solid var(--linea);
   border-radius: 5px;
@@ -315,14 +324,14 @@ h2 em {
 
 .portada-pequeno,
 .portada-autor {
-  font-size: 9px;
+  font-size: 0.5625rem;
   letter-spacing: 2px;
 }
 
 .portada-titulo {
   margin: 25px 0;
   font-family: var(--fuente-titulos);
-  font-size: 36px;
+  font-size: 2.25rem;
   line-height: 1.1;
 }
 
@@ -331,7 +340,7 @@ h2 em {
 }
 
 .categoria {
-  font-size: 9px;
+  font-size: 0.5625rem;
   letter-spacing: 1.3px;
 }
 
@@ -339,23 +348,24 @@ h2 em {
 .genero h3 {
   margin: 7px 0;
   font-family: var(--fuente-titulos);
-  font-size: 22px;
+  font-size: 1.375rem;
 }
 
 .datos-libro p,
 .genero p {
   margin-bottom: 0;
   color: var(--marron-claro);
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 
 .aclaracion {
   margin: 18px 0 0;
   color: var(--marron-claro);
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 
 /* 6. Géneros */
+
 .generos {
   background: var(--crema);
 }
@@ -373,18 +383,22 @@ h2 em {
   max-width: 600px;
   margin: 12px auto 0;
   color: var(--marron-claro);
-  font-size: 14px;
+  font-size: 0.875rem;
   text-align: center;
 }
 
+/* Distribución de los géneros mediante Flexbox */
+
 .rejilla-generos {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
   gap: 17px;
   margin-top: 38px;
 }
 
 .genero {
+  flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
   padding: 27px 20px;
   border: 1px solid var(--linea);
   border-radius: 4px;
@@ -400,10 +414,11 @@ h2 em {
 
 .genero > .material-symbols-outlined {
   color: var(--terracota);
-  font-size: 31px;
+  font-size: 1.9375rem;
 }
 
 /* 7. Nuestro rincón */
+
 .rincon {
   padding: 90px 0;
 }
@@ -436,7 +451,7 @@ h2 em {
 
 .rincon-texto p {
   color: var(--marron-claro);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 .enlace {
@@ -445,15 +460,16 @@ h2 em {
   gap: 8px;
   margin-top: 8px;
   color: var(--terracota-oscuro);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
 }
 
 .enlace .material-symbols-outlined {
-  font-size: 17px;
+  font-size: 1.0625rem;
 }
 
 /* 8. Pie de página */
+
 .pie {
   padding: 45px 0 18px;
   background: #49352b;
@@ -462,7 +478,7 @@ h2 em {
 
 .pie-contenido {
   display: flex;
-  align-items: start;
+  align-items: flex-start;
   justify-content: space-between;
   padding-bottom: 35px;
 }
@@ -474,12 +490,12 @@ h2 em {
 .pie-contenido p {
   margin: 12px 0 0;
   color: #d0bfb0;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 
 .redes > span {
   color: #d0bfb0;
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 700;
   letter-spacing: 1.5px;
 }
@@ -493,8 +509,9 @@ h2 em {
 .iconos-redes a {
   width: 35px;
   height: 35px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid #806858;
   border-radius: 50%;
   transition: background 0.2s ease;
@@ -510,10 +527,11 @@ h2 em {
   padding-top: 15px;
   border-top: 1px solid #6b5548;
   color: #c7b5a6;
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 /* 9. Botón fijo */
+
 .volver-arriba {
   position: fixed;
   right: 24px;
@@ -521,8 +539,9 @@ h2 em {
   z-index: 5;
   width: 45px;
   height: 45px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--linea);
   border-radius: 50%;
   background: var(--papel);
@@ -537,7 +556,9 @@ h2 em {
 }
 
 /* 10. Adaptación a tablets y móviles */
+
 @media (max-width: 800px) {
+
   .hero-contenido,
   .rincon-contenido {
     gap: 35px;
@@ -548,16 +569,21 @@ h2 em {
   }
 
   .rejilla-generos {
-    grid-template-columns: repeat(2, 1fr);
+    flex-wrap: wrap;
+  }
+
+  .genero {
+    flex: 1 1 calc(50% - 17px);
   }
 
   .encabezado-seccion h2,
   .rincon-texto h2 {
-    font-size: 36px;
+    font-size: 2.25rem;
   }
 }
 
 @media (max-width: 650px) {
+
   .contenedor {
     width: min(100% - 36px, 520px);
   }
@@ -573,7 +599,7 @@ h2 em {
   }
 
   .menu-boton .material-symbols-outlined {
-    font-size: 29px;
+    font-size: 1.8125rem;
   }
 
   .navegacion {
@@ -635,8 +661,12 @@ h2 em {
   }
 
   .rejilla-libros {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 18px;
+  }
+
+  .tarjeta-libro {
+    flex: auto;
   }
 
   .portada {
@@ -658,8 +688,14 @@ h2 em {
 }
 
 @media (max-width: 390px) {
+
   .rejilla-generos {
-    grid-template-columns: 1fr;
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+
+  .genero {
+    flex: auto;
   }
 
   .pie-contenido {
@@ -667,6 +703,7 @@ h2 em {
   }
 
   h1 {
-    font-size: 46px;
+    font-size: 2.875rem;
   }
 }
+
